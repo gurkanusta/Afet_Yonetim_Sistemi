@@ -1,0 +1,6 @@
+@AfetYonetim.API_HostAddress = http://localhost:5258
+
+GET {{AfetYonetim.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
